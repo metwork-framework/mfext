@@ -11,6 +11,6 @@ python_discovery==1.6.4
 setuptools==84.2.1
 six==1.17.0
 typing-extensions==4.16.0
-virtualenv==21.14.13
+virtualenv==21.15.14
 wheel==0.48.0
 zipp==3.21.0
