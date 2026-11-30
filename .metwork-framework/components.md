@@ -92,7 +92,7 @@
 | [httpcore](https://www.encode.io/httpcore/) | 1.0.9 | python3 |
 | [httpx](https://github.com/encode/httpx) | 0.28.1 | python3 |
 | [identify](https://github.com/pre-commit/identify) | 2.6.9 | python3_devtools |
-| [idna](https://pypi.org/project/idna) | 3.19 | python3 |
+| [idna](https://pypi.org/project/idna) | 3.20 | python3 |
 | [imagesize](https://pypi.org/project/imagesize) | 2.0.1 | python3_devtools |
 | [importlib_metadata](https://pypi.org/project/importlib_metadata) | 8.6.1 | python3_core |
 | [importlib_resources](https://pypi.org/project/importlib_resources) | 6.5.2 | python3 |
