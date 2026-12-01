@@ -366,6 +366,11 @@
 - build orjson from sources with rust 1.97.1 now available (#3097)
 - bump lxml from 6.1.0 to 6.1.3 (compat. Python 3.15) (#3099)
 - bump psycopg2 from 2.9.10 to 2.9.13 (compat. Python 3.15 + gcc 14) (backport #3102) (#3103)
+- bump distlib from 0.4.3 to 0.4.4
+- bump idna from 3.19 to 3.20
+- bump platformdirs from 4.11.3 to 4.14.9
+- bump pip from 26.2.2 to 26.3 (#3110)
+- bump virtualenv from 21.14.13 to 21.15.14 (#3112)
 
 ### Bug Fixes
 
