@@ -60,7 +60,7 @@
 | [dill](https://github.com/uqfoundation/dill) | 0.4.0 | python3 |
 | [directory_observer](https://github.com/metwork-framework/directory_observer) | 2c499bd | python3 |
 | [diskcache](http://www.grantjenks.com/docs/diskcache/) | 5.6.3 | python3 |
-| [distlib](https://github.com/pypa/distlib) | 0.4.3 | python3_core |
+| [distlib](https://github.com/pypa/distlib) | 0.4.4 | python3_core |
 | [distro](https://github.com/python-distro/distro) | 1.9.0 | python3_core |
 | [docutils](https://docutils.sourceforge.io) | 0.23 | python3_devtools |
 | [dtreetrawl](https://github.com/raamsri/dtreetrawl) | master20190715 | core |
@@ -91,7 +91,7 @@
 | [httpcore](https://www.encode.io/httpcore/) | 1.0.9 | python3 |
 | [httpx](https://github.com/encode/httpx) | 0.28.1 | python3 |
 | [identify](https://github.com/pre-commit/identify) | 2.6.9 | python3_devtools |
-| [idna](https://pypi.org/project/idna) | 3.19 | python3 |
+| [idna](https://pypi.org/project/idna) | 3.20 | python3 |
 | [imagesize](https://pypi.org/project/imagesize) | 2.0.1 | python3_devtools |
 | [importlib_metadata](https://pypi.org/project/importlib_metadata) | 8.6.1 | python3_core |
 | [importlib_resources](https://pypi.org/project/importlib_resources) | 6.5.2 | python3 |
@@ -135,7 +135,7 @@
 | [lua-resty-http](https://github.com/pintsized/lua-resty-http) | master-20160530 | openresty |
 | [lua-resty-statsd](https://github.com/metwork-framework/lua-resty-statsd) | 0.0.3 | openresty |
 | [lunr](https://pypi.org/project/lunr) | 0.8.0 | python3_devtools |
-| [lxml](https://lxml.de/) | 6.1.3 | python3 |
+| [lxml](https://lxml.de/) | 6.2.1 | python3 |
 | [Mako](https://www.makotemplates.org/) | 1.4.3 | python3 |
 | [markdown-it-py](https://github.com/executablebooks/markdown-it-py) | 3.0.0 | python3 |
 | [Markdown](https://Python-Markdown.github.io/) | 3.10.2 | python3 |
@@ -193,9 +193,9 @@
 | [pickleshare](https://github.com/pickleshare/pickleshare) | 0.7.5 | python3 |
 | [pika](https://pika.readthedocs.io) | 1.3.2 | python3 |
 | [pillow](https://python-pillow.org) | 13.0.0 | python3 |
-| [pip](https://pip.pypa.io/) | 26.2.2 | python3_core |
+| [pip](https://pip.pypa.io/) | 26.3 | python3_core |
 | [pipdeptree](https://github.com/tox-dev/pipdeptree) | 2.26.0 | python3_devtools |
-| [platformdirs](https://github.com/tox-dev/platformdirs) | 4.11.3 | python3_core |
+| [platformdirs](https://github.com/tox-dev/platformdirs) | 4.14.9 | python3_core |
 | [pluggy](https://pypi.org/project/pluggy) | 1.6.0 | python3_core |
 | [postgis-geohash](https://github.com/adelplanque/postgis-geohash) | 0.1.2 | scientific_core |
 | [postgis](https://postgis.net) | 3.7.0 | scientific_core |
@@ -314,7 +314,7 @@
 | [Unidecode](https://pypi.org/project/Unidecode) | 1.3.8 | python3 |
 | [urllib3](https://pypi.org/project/urllib3) | 2.8.0 | python3 |
 | [vector](https://vector.dev/) | 0.49.0 | monitoring |
-| [virtualenv](https://github.com/pypa/virtualenv) | 21.14.13 | python3_core |
+| [virtualenv](https://github.com/pypa/virtualenv) | 21.15.14 | python3_core |
 | [watchdog](https://github.com/gorakhargosh/watchdog) | 6.0.0 | python3_devtools |
 | [wcmatch](https://github.com/facelessuser/wcmatch) | 12.0.4 | python3_devtools |
 | [wcwidth](https://github.com/jquast/wcwidth) | 0.2.13 | python3 |
