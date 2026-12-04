@@ -2,10 +2,10 @@ include ../../../adm/root.mk
 include ../../package.mk
 
 export NAME=openssl
-export VERSION=3.6.5
+export VERSION=3.5.10
 export EXTENSION=tar.gz
 export CHECKTYPE=MD5
-export CHECKSUM=e1df3c3fea55e3dc8bcb6b422f436fbc
+export CHECKSUM=ebbfe2ff0ac92e8e87f6f493009c1e95
 DESCRIPTION=\
 OpenSSL is a robust, commercial-grade, full-featured Open Source Toolkit for the TLS (formerly SSL), DTLS and QUIC protocols
 WEBSITE=https://www.openssl.org/
