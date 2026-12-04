@@ -371,6 +371,8 @@
 - bump platformdirs from 4.11.3 to 4.14.9
 - bump pip from 26.2.2 to 26.3 (#3110)
 - bump virtualenv from 21.14.13 to 21.15.14 (#3112)
+- bump lxml from 6.1.3 to 6.2.1
+- bump certifi from 2026.10.23 to 2026.11.20
 
 ### Bug Fixes
 
