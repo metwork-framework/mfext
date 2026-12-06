@@ -1,6 +1,6 @@
 distlib==0.4.4
 distro==1.9.0
-filelock==4.2.4
+filelock==4.3.0
 importlib-metadata==8.6.1
 packaging==26.3
 pathspec==1.0.4
