@@ -88,6 +88,7 @@ sphinxcontrib-qthelp==2.0.0
 sphinxcontrib-serializinghtml==2.0.0
 stevedore==5.9.1
 super-collections==0.5.3
-tox==4.28.4
+tomli_w==1.2.0
+tox==4.67.21
 watchdog==6.0.0
 wcmatch==12.0.4
