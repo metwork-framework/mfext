@@ -17,5 +17,6 @@
 - bump certifi from 2026.10.23 to 2026.11.20
 - swith openssl from 3.6.x (EOL) to 3.5.10 (LTS)
 - bump pytest from 9.1.1 to 9.2.0
+- bump filelock from 4.2.4 to 4.3.3 (fix 30 moderate/low CVE)
 
 
