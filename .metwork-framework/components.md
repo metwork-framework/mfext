@@ -247,7 +247,7 @@
 | [pytest](https://docs.pytest.org/en/latest/) | 9.2.0 | python3_devtools |
 | [pytest_httpserver](https://pypi.org/project/pytest_httpserver) | 1.1.2 | python3_devtools |
 | [python-dateutil](https://github.com/dateutil/dateutil) | 2.9.0.post0 | python3 |
-| [python-discovery](https://github.com/tox-dev/python-discovery) | 1.6.4 | python3_core |
+| [python-discovery](https://github.com/tox-dev/python-discovery) | 1.9.10 | python3_core |
 | [python-ldap](https://www.python-ldap.org/) | 3.4.5 | python3 |
 | [Python](http://python.org/) | 3.14.10 | python3_core |
 | [pytokens](https://github.com/tusharsadhwani/pytokens) | 0.4.1 | python3_devtools |
@@ -302,9 +302,10 @@
 | [terminaltables3](https://github.com/matthewdeanmartin/terminaltables3) | 4.0.0 | python3 |
 | [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) | 2.2.0 | devtools |
 | [threadpoolctl](https://github.com/joblib/threadpoolctl) | 3.6.0 | python3 |
+| [tomli_w](https://github.com/hukkin/tomli-w) | 1.2.0 | python3_devtools |
 | [tomlkit](https://github.com/sdispater/tomlkit) | 0.13.2 | python3 |
 | [tornado](http://www.tornadoweb.org/) | 6.6.1 | python3 |
-| [tox](http://tox.readthedocs.org) | 4.28.4 | python3_devtools |
+| [tox](https://tox.wiki) | 4.67.21 | python3_devtools |
 | [tqdm](https://tqdm.github.io) | 4.67.1 | python3 |
 | [traitlets](https://github.com/ipython/traitlets) | 5.14.3 | python3 |
 | [typer](https://github.com/fastapi/typer) | 0.26.4 | python3 |
@@ -332,4 +333,4 @@
 | [zeromq](https://zeromq.org/) | 4.3.5 | core |
 | [zipp](https://pypi.org/project/zipp) | 3.21.0 | python3_core |
 
-*(331 components)*
+*(332 components)*

@@ -7,7 +7,7 @@ pathspec==1.0.4
 platformdirs==4.14.9
 pluggy==1.6.0
 pyparsing==3.2.1
-python_discovery==1.6.4
+python_discovery==1.9.10
 setuptools==84.2.1
 six==1.17.0
 typing-extensions==4.16.0
