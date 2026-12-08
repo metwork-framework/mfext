@@ -376,6 +376,7 @@
 - swith openssl from 3.6.x (EOL) to 3.5.10 (LTS)
 - bump pytest from 9.1.1 to 9.2.0 (backport #3121) (#3122)
 - bump filelock from 4.2.4 to 4.3.3 (fix 30 moderate/low CVE)
+- bump tox from 4.28.4 to 4.67.21 (need upgrade of python-discovery)
 
 ### Bug Fixes
 
