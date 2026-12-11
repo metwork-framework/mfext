@@ -20,5 +20,7 @@
 - bump filelock from 4.2.4 to 4.3.3 (fix 30 moderate/low CVE)
 - bump tox from 4.28.4 to 4.67.21 (need upgrade of python-discovery)
 - bump narwhals from 1.37.0 to 2.31.0
+- bump pip from 26.3 to 26.3.1
+- bump Python from 3.14.10 to 3.14.11
 
 
