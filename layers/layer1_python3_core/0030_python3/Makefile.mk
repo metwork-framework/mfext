@@ -2,10 +2,10 @@ include ../../../adm/root.mk
 include ../../package.mk
 
 export NAME=Python
-export VERSION=3.14.10
+export VERSION=3.14.11
 export EXTENSION=tar.xz
 export CHECKTYPE=MD5
-export CHECKSUM=9016607a3bf13104f3777aafc1215d41
+export CHECKSUM=02078a4770e917c667615b7c80e10f25
 DESCRIPTION=\
 Python is an interpreted, object-oriented, high-level programming language.
 WEBSITE=http://python.org/
