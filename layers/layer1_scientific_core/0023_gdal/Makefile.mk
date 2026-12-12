@@ -2,10 +2,10 @@ include ../../../adm/root.mk
 include ../../package.mk
 
 export NAME=gdal
-export VERSION=3.13.3
+export VERSION=3.13.4
 export EXTENSION=tar.gz
 export CHECKTYPE=MD5
-export CHECKSUM=be38e92214ab6103b2134f9f5b0946ce
+export CHECKSUM=bff41bbede21a6676b503e276ac901f7
 DESCRIPTION=\
 GDAL is a set of libraries and tools for raster and vector geospatial data formats. \
 As a library, it presents a single raster abstract data model and single vector abstract data model \
