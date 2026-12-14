@@ -380,6 +380,7 @@
 - bump narwhals from 1.37.0 to 2.31.0
 - bump pip from 26.3 to 26.3.1
 - bump Python from 3.14.10 to 3.14.11 (backport #3132) (#3133)
+- bump gdal from 3.13.3 to 3.13.4
 
 ### Bug Fixes
 
