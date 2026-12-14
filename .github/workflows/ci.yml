@@ -32,7 +32,7 @@ jobs:
   ci_build:
 
 
-    runs-on: [self-hosted, metwork]
+    runs-on: [self-hosted, Linux, X64, metwork]
 
 
 
