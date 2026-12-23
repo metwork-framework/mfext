@@ -381,6 +381,8 @@
 - bump pip from 26.3 to 26.3.1
 - bump Python from 3.14.10 to 3.14.11 (backport #3132) (#3133)
 - bump gdal from 3.13.3 to 3.13.4
+- bump diskcache from 5.6.3 to 5.6.4 (backport #3140) (#3141)
+- bump docutils from 0.23 to 0.23.2 (fix high CVE-2026-144963)
 
 ### Bug Fixes
 
