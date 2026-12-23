@@ -59,10 +59,10 @@
 | [deprecation](http://deprecation.readthedocs.io/) | 2.1.0 | python3 |
 | [dill](https://github.com/uqfoundation/dill) | 0.4.0 | python3 |
 | [directory_observer](https://github.com/metwork-framework/directory_observer) | 2c499bd | python3 |
-| [diskcache](http://www.grantjenks.com/docs/diskcache/) | 5.6.3 | python3 |
+| [diskcache](http://www.grantjenks.com/docs/diskcache/) | 5.6.4 | python3 |
 | [distlib](https://github.com/pypa/distlib) | 0.4.4 | python3_core |
 | [distro](https://github.com/python-distro/distro) | 1.9.0 | python3_core |
-| [docutils](https://docutils.sourceforge.io) | 0.23 | python3_devtools |
+| [docutils](https://docutils.sourceforge.io) | 0.23.2 | python3_devtools |
 | [dtreetrawl](https://github.com/raamsri/dtreetrawl) | master20190715 | core |
 | [entrypoints](https://github.com/takluyver/entrypoints) | 0.4 | python3 |
 | [envtpl](https://github.com/metwork-framework/envtpl) | 4cd1056 | python3 |
