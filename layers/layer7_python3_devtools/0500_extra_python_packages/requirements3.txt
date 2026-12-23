@@ -10,7 +10,7 @@ bracex==3.2.4
 cfgv==3.4.0
 coverage==7.7.1
 coveralls==4.1.0
-docutils==0.23
+docutils==0.23.2
 exceptiongroup==1.2.2
 execnet==2.1.1
 #filprofiler==2024.11.2 not Python 3.14 compliant
