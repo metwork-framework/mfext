@@ -216,14 +216,13 @@
 | [psycopg2](https://psycopg.org/) | 2.9.13 | python3_scientific_core |
 | [ptyprocess](https://github.com/pexpect/ptyprocess) | 0.7.0 | python3 |
 | [pure_eval](http://github.com/alexmojaki/pure_eval) | 0.2.3 | python3 |
-| [py-spy](https://github.com/benfred/py-spy) | 0.4.1 | python3_devtools |
 | [pyasn1](https://github.com/pyasn1/pyasn1) | 0.6.5 | python3 |
 | [pyasn1_modules](https://github.com/pyasn1/pyasn1-modules) | 0.4.1 | python3 |
 | [pyasyncore](https://github.com/simonrob/pyasyncore) | 1.0.4 | python3 |
 | [pycodestyle](https://pycodestyle.pycqa.org/) | 2.12.1 | python3 |
 | [pycparser](https://github.com/eliben/pycparser) | 3.0 | python3 |
 | [pydantic](https://github.com/pydantic/pydantic) | 2.13.5 | python3 |
-| [pydantic_core](https://github.com/pydantic/pydantic) | 2.46.5 | python3 |
+| [pydantic_core](https://github.com/pydantic) | 2.46.5 | python3 |
 | [pydata-sphinx-theme](https://pypi.org/project/pydata-sphinx-theme) | 0.24.0 | python3_devtools |
 | [pydocstyle](https://www.pydocstyle.org/en/stable/) | 6.3.0 | python3_devtools |
 | [pyflakes](https://github.com/PyCQA/pyflakes) | 3.2.0 | python3_devtools |
