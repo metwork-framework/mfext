@@ -8,6 +8,11 @@ bracex==2.5
 bump-pydantic==0.8.0
 cfgv==3.4.0
 coverage==7.7.1
+<<<<<<< HEAD
+=======
+coveralls==4.1.0
+docutils==0.23.2
+>>>>>>> 6727e7b (feat: bump docutils from 0.23 to 0.23.2 (fix high CVE-2026-144963))
 exceptiongroup==1.2.2
 execnet==2.1.1
 filprofiler==2024.11.2

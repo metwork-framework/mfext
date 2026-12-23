@@ -58,10 +58,18 @@
 | [Deprecated](https://github.com/laurent-laporte-pro/deprecated) | 1.2.18 | python3 |
 | [deprecation](http://deprecation.readthedocs.io/) | 2.1.0 | python3 |
 | [dill](https://github.com/uqfoundation/dill) | 0.4.0 | python3 |
+<<<<<<< HEAD
 | [directory_observer](https://github.com/metwork-framework/directory_observer) | 403e3b0 | python3 |
 | [diskcache](http://www.grantjenks.com/docs/diskcache/) | 5.6.3 | python3 |
 | [distlib](https://github.com/pypa/distlib) | 0.4.3 | python3_core |
 | [distro](https://github.com/python-distro/distro) | 1.9.0 | python3_core |
+=======
+| [directory_observer](https://github.com/metwork-framework/directory_observer) | 2c499bd | python3 |
+| [diskcache](http://www.grantjenks.com/docs/diskcache/) | 5.6.4 | python3 |
+| [distlib](https://github.com/pypa/distlib) | 0.4.4 | python3_core |
+| [distro](https://github.com/python-distro/distro) | 1.9.0 | python3_core |
+| [docutils](https://docutils.sourceforge.io) | 0.23.2 | python3_devtools |
+>>>>>>> 6727e7b (feat: bump docutils from 0.23 to 0.23.2 (fix high CVE-2026-144963))
 | [dtreetrawl](https://github.com/raamsri/dtreetrawl) | master20190715 | core |
 | [editables](https://pypi.org/project/editables) | 0.5 | python3_core |
 | [entrypoints](https://github.com/takluyver/entrypoints) | 0.4 | python3 |
