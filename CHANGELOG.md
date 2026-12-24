@@ -383,6 +383,7 @@
 - bump gdal from 3.13.3 to 3.13.4
 - bump diskcache from 5.6.3 to 5.6.4 (backport #3140) (#3141)
 - bump docutils from 0.23 to 0.23.2 (fix high CVE-2026-144963)
+- bump wcmatch from 12.0.4 to 13.0.2 (fix moderate CVE-2026-141598)
 
 ### Bug Fixes
 
