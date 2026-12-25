@@ -21,7 +21,7 @@ cachetools==5.5.2
 Cerberus==1.3.7
 chardet==5.2.0
 charset_normalizer==3.4.2
-Click==8.1.8
+Click==8.4.2
 colorama==0.4.6
 commonmark==0.9.1
 -e git+https://github.com/metwork-framework/cookiecutter.git@ee21fc8a58f1252a84858c9c217eb659609a6275#egg=cookiecutter
@@ -45,7 +45,7 @@ fsspec==2026.9.0
 geojson==3.2.0
 gitignore-parser==0.1.11
 hiredis==3.1.0
-idna==3.10
+idna==3.18
 inotify-simple==1.3.5
 ipython==9.0.2
 ipython_pygments_lexers==1.1.1
