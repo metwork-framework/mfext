@@ -89,8 +89,8 @@
 | [hiredis](https://redis.com/lp/hiredis/) | 1.4.1 | core |
 | [hiredis](https://github.com/redis/hiredis-py) | 3.4.1 | python3 |
 | [hjson](http://github.com/hjson/hjson-py) | 3.1.0 | python3_devtools |
-| [httpcore](https://www.encode.io/httpcore/) | 1.0.9 | python3 |
-| [httpx](https://github.com/encode/httpx) | 0.28.1 | python3 |
+| [httpcore2](https://github.com/pydantic/httpx2) | 2.18.2 | python3 |
+| [httpx2](https://github.com/pydantic/httpx2) | 2.18.2 | python3 |
 | [identify](https://github.com/pre-commit/identify) | 2.6.9 | python3_devtools |
 | [idna](https://pypi.org/project/idna) | 3.20 | python3 |
 | [imagesize](https://pypi.org/project/imagesize) | 2.0.1 | python3_devtools |
@@ -278,7 +278,6 @@
 | [six](https://github.com/benjaminp/six) | 1.17.0 | python3_core |
 | [sloccount](https://www.dwheeler.com/sloccount/) | 2.26 | devtools |
 | [smmap](https://github.com/gitpython-developers/smmap) | 5.0.2 | python3_devtools |
-| [sniffio](https://github.com/python-trio/sniffio) | 1.3.1 | python3 |
 | [snowballstemmer](https://github.com/snowballstem/snowball) | 3.1.1 | python3_devtools |
 | [sortedcontainers](http://www.grantjenks.com/docs/sortedcontainers/) | 2.4.0 | python3 |
 | [soupsieve](https://github.com/facelessuser/soupsieve) | 4.1 | python3 |
@@ -308,6 +307,7 @@
 | [tox](https://tox.wiki) | 4.67.21 | python3_devtools |
 | [tqdm](https://tqdm.github.io) | 4.67.1 | python3 |
 | [traitlets](https://github.com/ipython/traitlets) | 5.14.3 | python3 |
+| [truststore](https://pypi.org/project/truststore) | 0.10.5 | python3 |
 | [typer](https://github.com/fastapi/typer) | 0.26.4 | python3 |
 | [types-python-dateutil](https://github.com/python/typeshed) | 2.9.0.20241206 | python3 |
 | [typing-inspection](https://github.com/pydantic/typing-inspection) | 0.4.2 | python3 |
