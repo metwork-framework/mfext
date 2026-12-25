@@ -134,7 +134,7 @@ structlog==23.1.0
 termcolor==2.5.0
 terminaltables3==4.0.0
 threadpoolctl==3.6.0
-tomlkit==0.13.2
+tomlkit==0.15.3
 tornado==6.6.1
 tqdm==4.67.1
 traitlets==5.14.3
