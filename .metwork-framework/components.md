@@ -40,7 +40,7 @@
 | [charset-normalizer](https://pypi.org/project/charset-normalizer) | 3.4.2 | python3 |
 | [circus](https://pypi.org/project/circus) | 6fdf573 | python3_circus |
 | [circus_autorestart_plugin](https://github.com/metwork-framework/circus_autorestart_plugin) | 9d208a1 | python3_circus |
-| [click](https://pypi.org/project/click) | 8.1.8 | python3 |
+| [click](https://pypi.org/project/click) | 8.4.2 | python3 |
 | [colorama](https://github.com/tartley/colorama) | 0.4.6 | python3 |
 | [commonmark](https://github.com/rtfd/commonmark.py) | 0.9.1 | python3 |
 | [ConfigUpdater](https://github.com/pyscaffold/configupdater) | 3.2 | python3 |
@@ -99,7 +99,7 @@
 | [hiredis](https://github.com/redis/hiredis-py) | 3.1.0 | python3 |
 | [hjson](http://github.com/hjson/hjson-py) | 3.1.0 | python3_devtools |
 | [identify](https://github.com/pre-commit/identify) | 2.6.9 | python3_devtools |
-| [idna](https://pypi.org/project/idna) | 3.10 | python3 |
+| [idna](https://pypi.org/project/idna) | 3.18 | python3 |
 | [importlib_metadata](https://pypi.org/project/importlib_metadata) | 8.6.1 | python3_core |
 | [iniconfig](https://github.com/pytest-dev/iniconfig) | 2.1.0 | python3_devtools |
 | [inotify_simple](https://github.com/chrisjbillington/inotify_simple) | 1.3.5 | python3 |
@@ -296,7 +296,7 @@
 | [terminaltables3](https://github.com/matthewdeanmartin/terminaltables3) | 4.0.0 | python3 |
 | [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) | 2.2.0 | devtools |
 | [threadpoolctl](https://github.com/joblib/threadpoolctl) | 3.6.0 | python3 |
-| [tomlkit](https://github.com/sdispater/tomlkit) | 0.13.2 | python3 |
+| [tomlkit](https://github.com/sdispater/tomlkit) | 0.13.3 | python3 |
 | [tornado](http://www.tornadoweb.org/) | 6.5.10 | python3 |
 | [tox](http://tox.readthedocs.org) | 4.25.0 | python3_devtools |
 | [tqdm](https://tqdm.github.io) | 4.67.1 | python3 |
