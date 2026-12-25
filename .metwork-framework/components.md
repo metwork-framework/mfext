@@ -303,7 +303,7 @@
 | [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) | 2.2.0 | devtools |
 | [threadpoolctl](https://github.com/joblib/threadpoolctl) | 3.6.0 | python3 |
 | [tomli_w](https://github.com/hukkin/tomli-w) | 1.2.0 | python3_devtools |
-| [tomlkit](https://github.com/sdispater/tomlkit) | 0.13.2 | python3 |
+| [tomlkit](https://github.com/python-poetry/tomlkit) | 0.15.3 | python3 |
 | [tornado](http://www.tornadoweb.org/) | 6.6.1 | python3 |
 | [tox](https://tox.wiki) | 4.67.21 | python3_devtools |
 | [tqdm](https://tqdm.github.io) | 4.67.1 | python3 |
