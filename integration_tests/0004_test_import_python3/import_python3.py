@@ -73,8 +73,8 @@ import gitignore_parser
 import h11
 import hiredis
 import hjson
-import httpcore
-import httpx
+import httpcore2
+import httpx2
 import idna
 import imagesize
 import importlib_resources
@@ -206,7 +206,6 @@ import simple_term_menu
 import simpleeval
 import six
 import smmap
-import sniffio
 import snowballstemmer
 import sortedcontainers
 import soupsieve
@@ -226,6 +225,7 @@ import tomli_w
 import tox
 import tqdm
 import traitlets
+import truststore
 import typer
 import typing_extensions
 import typing_inspect
