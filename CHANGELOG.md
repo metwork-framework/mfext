@@ -5,6 +5,7 @@
 ### New Features
 
 - bump openresty from 1.31.8.1 to 1.31.9.1 (fix 4 critical CVE) (#3092)
+- bump click from 8.1.8 to 8.4.2 and idna from 3.10 to 3.18 (#3151)
 
 ## v2.3.19 (2026-11-21)
 
