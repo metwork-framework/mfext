@@ -6,6 +6,7 @@
 
 - bump openresty from 1.31.8.1 to 1.31.9.1 (fix 4 critical CVE) (#3092)
 - bump click from 8.1.8 to 8.4.2 and idna from 3.10 to 3.18 (#3151)
+- bump bracex from 2.4 to 3.0.1 (fix high CVE-2026-63185 and CVE-2026-62980)
 
 ## v2.3.19 (2026-11-21)
 
