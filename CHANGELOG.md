@@ -386,6 +386,7 @@
 - bump wcmatch from 12.0.4 to 13.0.2 (fix moderate CVE-2026-141598)
 - bump tomlkit from 0.13.2 to 0.15.3
 - replace httpx and httpcore by httpx2 and httpcore2 (#3149)
+- bump filelock from 4.3.3 to 4.7.0 (fix 3 low CVE)
 
 ### Bug Fixes
 
